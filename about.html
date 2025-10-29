@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Skin Disease Detector</title>
+    <!-- Redirect Protection -->
+  <script>
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header + Navbar -->
+   <!-- Header (Same on Every Page) -->
+<header>
+    <h1>Skin Disease Detector</h1>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="upload.html">Upload Image</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="result.html">Results</a>
+        <a href="patient.html">Patient Info</a>
+        <a href="doctor.html">Doctor Page</a>
+        <a href="about.html" class="active">About</a>
+        <a href="FAQS.html">FAQs</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <button id="theme-toggle">🌙 Dark Mode</button>
+</header>
+
+
+    <!-- Hero Section -->
+    <main>
+        <section class="about-hero">
+            <h2>About Skin Disease Detector</h2>
+            <p>Skin Disease Detector is an AI-powered healthcare solution designed to identify common skin conditions through image analysis.</p>
+        </section>
+
+        <!-- Project Overview -->
+        <section class="about-overview">
+            <h3>Project Overview</h3>
+            <p>This system combines computer vision and machine learning to provide probability-based predictions and personalized suggestions.</p>
+            <p>Users can upload images of skin conditions and receive detailed insights for better awareness and care.</p>
+        </section>
+
+        <!-- Team Section -->
+        <section class="about-team">
+            <h3>Development Team</h3>
+            <ul>
+                <li><strong>Maliha Bhatti</strong> – Image upload and Web Integration</li>
+                <li><strong>Mamoona Ehsan</strong> – ML Model & Result Display</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Skin Disease Detector. All rights reserved.</p>
+    </footer>
+
+    <!-- JS Files -->
+    <script src="java.js"></script> <!-- existing JS for theme & animations -->
+</body>
+</html>

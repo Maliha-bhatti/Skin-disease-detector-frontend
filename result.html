@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result - Skin Disease Detector</title>
+      <!-- Redirect Protection -->
+  <script>
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <!-- Header (Same on Every Page) -->
+<header>
+    <h1>Skin Disease Detector</h1>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="upload.html">Upload Image</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="result.html" class="active">Results</a>
+        <a href="patient.html">Patient Info</a>
+        <a href="doctor.html">Doctor Page</a>
+        <a href="about.html">About</a>
+        <a href="FAQS.html">FAQs</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <button id="theme-toggle">🌙 Dark Mode</button>
+</header>
+
+
+    <!-- Result Section -->
+    <main>
+        <section class="hero-section">
+            <h2>Detection Results</h2>
+            <p>Below are the analyzed results based on your uploaded skin image.</p>
+        </section>
+
+        <section class="result-section">
+            <div class="card">
+                <h3>Disease Detected</h3>
+                <p id="disease-name">Loading...</p>
+            </div>
+            <div class="card">
+                <h3>Confidence Level</h3>
+                <p id="probability">Loading...</p>
+            </div>
+            <div class="card">
+                <h3>Suggested Care</h3>
+                <ul id="suggestions-list">
+                    <li>Waiting for prediction...</li>
+                </ul>
+            </div>
+        </section>
+
+        <div class="center-btn">
+            <a href="upload.html" class="btn-upload">Try Another Image</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Skin Disease Detector. All rights reserved.</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="java.js"></script>
+</body>
+</html>

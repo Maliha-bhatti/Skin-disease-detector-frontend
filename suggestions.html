@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suggestions - Skin Disease Detector</title>
+      <!-- Redirect Protection -->
+  <script>
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header + Navbar -->
+   <!-- Header (Same on Every Page) -->
+<header>
+    <h1>Skin Disease Detector</h1>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="upload.html">Upload Image</a>
+        <a href="suggestions.html" class="active">Suggestions</a>
+        <a href="result.html">Results</a>
+        <a href="patient.html">Patient Info</a>
+        <a href="doctor.html">Doctor Page</a>
+        <a href="about.html">About</a>
+        <a href="FAQS.html">FAQs</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <button id="theme-toggle">🌙 Dark Mode</button>
+</header>
+
+
+    <!-- Suggestion Section -->
+    <main>
+        <section class="hero-section">
+            <h2>Prediction & Suggestions</h2>
+            <p>After uploading an image, see the predicted skin disease along with confidence score and suggested steps to manage it.</p>
+        </section>
+
+        <section class="cards-section">
+            <div class="card">
+                <h3>Disease Detected</h3>
+                <p id="disease-name">-</p>
+            </div>
+            <div class="card">
+                <h3>Probability</h3>
+                <p id="probability">-</p>
+            </div>
+            <div class="card">
+                <h3>Suggestions</h3>
+                <ul id="suggestions-list">
+                    <li>Upload an image first to see suggestions</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="upload-section">
+            <div class="upload-card">
+                <input type="file" id="fileInput" accept="image/*">
+                <p id="fileName">No file chosen</p>
+                <button class="btn-upload" id="predictBtn">Predict & Show Suggestions</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Skin Disease Detector. All rights reserved.</p>
+    </footer>
+
+    <!-- JS Files -->
+    <script src="java.js"></script> <!-- for dark/light mode + animations -->
+    <script src="java.js"></script> <!-- for suggestions logic -->
+</body>
+</html>

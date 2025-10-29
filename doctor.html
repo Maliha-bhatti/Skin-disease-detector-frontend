@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Panel</title>
+      <!-- Redirect Protection -->
+  <script>
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header + Navbar -->
+    <header>
+    <!-- Header (Same on Every Page) -->
+<header>
+    <h1>Skin Disease Detector</h1>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="upload.html">Upload Image</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="result.html">Results</a>
+        <a href="patient.html">Patient Info</a>
+        <a href="doctor.html" class="active">Doctor Page</a>
+        <a href="about.html">About</a>
+        <a href="FAQS.html">FAQs</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <button id="theme-toggle">🌙 Dark Mode</button>
+</header>
+
+    <!-- Doctor Records Table -->
+    <main>
+        <section class="hero-section">
+            <h2>Patient Records</h2>
+            <p>Review AI predictions and add notes.</p>
+        </section>
+
+        <section class="records-section">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Patient</th>
+                        <th>Disease</th>
+                        <th>Probability</th>
+                        <th>Suggestions</th>
+                        <th>Doctor Notes</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="recordsBody">
+                    <tr>
+                        <td>John Doe</td>
+                        <td>Acne</td>
+                        <td>85%</td>
+                        <td>Keep skin clean, apply mild cream</td>
+                        <td><input type="text" value="" placeholder="Add notes"></td>
+                        <td><button class="btn-update">Save</button></td>
+                    </tr>
+                    <tr>
+                        <td>Jane Smith</td>
+                        <td>Eczema</td>
+                        <td>78%</td>
+                        <td>Use moisturizing lotion daily</td>
+                        <td><input type="text" value="" placeholder="Add notes"></td>
+                        <td><button class="btn-update">Save</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Skin Disease Detector</p>
+    </footer>
+
+    <script src="java.js"></script>
+</body>
+</html>
+

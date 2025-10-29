@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQs - Skin Disease Detector</title>
+    <!-- Redirect Protection -->
+  <script>
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header + Navbar ===== -->
+  <!-- Header (Same on Every Page) -->
+<header>
+    <h1>Skin Disease Detector</h1>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="upload.html">Upload Image</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="result.html">Results</a>
+        <a href="patient.html">Patient Info</a>
+        <a href="doctor.html">Doctor Page</a>
+        <a href="about.html">About</a>
+        <a href="FAQS.html" class="active">FAQs</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <button id="theme-toggle">🌙 Dark Mode</button>
+</header>
+
+
+  <!-- ===== FAQ Section ===== -->
+  <main>
+    <section class="faq-section">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-card">
+        <p class="faq-question"><strong>Q1:</strong> What is the purpose of the Skin Disease Detector?</p>
+        <p class="faq-answer">The project helps users detect possible skin diseases by uploading an image and receiving AI-based predictions with suggestions.</p>
+      </div>
+
+      <div class="faq-card">
+        <p class="faq-question"><strong>Q2:</strong> How does the system work?</p>
+        <p class="faq-answer">It uses a trained machine learning model to analyze the uploaded image and identify visible symptoms related to common skin diseases.</p>
+      </div>
+
+      <div class="faq-card">
+        <p class="faq-question"><strong>Q3:</strong> Can doctors also access this system?</p>
+        <p class="faq-answer">Yes, registered doctors can log in to review patient reports, provide notes, and update treatment details.</p>
+      </div>
+
+      <div class="faq-card">
+        <p class="faq-question"><strong>Q4:</strong> Are my uploaded images saved?</p>
+        <p class="faq-answer">No, uploaded images are processed temporarily and not stored permanently to ensure user privacy.</p>
+      </div>
+
+      <div class="faq-card">
+        <p class="faq-question"><strong>Q5:</strong> Can I use this tool on mobile?</p>
+        <p class="faq-answer">Yes, the website is responsive and works smoothly on both desktop and mobile browsers.</p>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>&copy; 2025 Skin Disease Detector. All rights reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="java.js"></script>
+</body>
+</html>
+

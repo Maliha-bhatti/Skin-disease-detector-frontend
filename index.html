@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Possible Skin Diseases</title>
+      <!-- Redirect Protection -->
+  <script>
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header + Navbar -->
+    <!-- Header (Same on Every Page) -->
+<header>
+    <h1>Skin Disease Detector</h1>
+
+    <nav class="navbar">
+        <a href="index.html" class="active">Home</a>
+        <a href="upload.html">Upload Image</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="result.html">Results</a>
+        <a href="patient.html">Patient Info</a>
+        <a href="doctor.html">Doctor Page</a>
+        <a href="about.html">About</a>
+        <a href="FAQS.html">FAQs</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <button id="theme-toggle">🌙 Dark Mode</button>
+</header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero-section">
+            <h2>Common Skin Diseases</h2>
+            <p>These are some of the common skin conditions that can affect anyone. Our AI system can recognize these conditions from images and help highlight possible issues. Hover over the boxes to see them in focus. This gives an overview of the conditions our system can analyze for general awareness.</p>
+        </section>
+
+        <!-- Diseases Array Section -->
+        <section class="diseases-section">
+            <div class="disease-card">Acne</div>
+            <div class="disease-card">Eczema</div>
+            <div class="disease-card">Psoriasis</div>
+            <div class="disease-card">Rosacea</div>
+            <div class="disease-card">Hives</div>
+            <div class="disease-card">Melanoma</div>
+            <div class="disease-card">Vitiligo</div>
+            <div class="disease-card">Fungal Infection</div>
+            <div class="disease-card">Warts</div>
+            <div class="disease-card">Dermatitis</div>
+            <div class="disease-card">Cellulitis</div>
+            <div class="disease-card">Shingles</div>
+            <div class="disease-card">Cold Sores</div>
+            <div class="disease-card">Ringworm</div>
+            <div class="disease-card">Scabies</div>
+            <div class="disease-card">Impetigo</div>
+            <div class="disease-card">Psoriatic Arthritis</div>
+            <div class="disease-card">Seborrheic Dermatitis</div>
+            <div class="disease-card">Lupus</div>
+            <div class="disease-card">Alopecia Areata</div>
+            <div class="disease-card">Dermatofibroma</div>
+            <div class="disease-card">Keratosis Pilaris</div>
+            <div class="disease-card">Erythema</div>
+            <div class="disease-card">Lichen Planus</div>
+            <div class="disease-card">Hyperpigmentation</div>
+            <div class="disease-card">Hypopigmentation</div>
+            <div class="disease-card">Skin Tag</div>
+            <div class="disease-card">Actinic Keratosis</div>
+            <div class="disease-card">Basal Cell Carcinoma</div>
+            <div class="disease-card">Squamous Cell Carcinoma</div>
+            <div class="disease-card">Molluscum Contagiosum</div>
+            <div class="disease-card">Kaposi Sarcoma</div>
+            <div class="disease-card">Urticaria</div>
+            <div class="disease-card">Pyoderma</div>
+            <div class="disease-card">Erythrasma</div>
+            <div class="disease-card">Nummular Dermatitis</div>
+            <div class="disease-card">Sebaceous Cyst</div>
+            <div class="disease-card">Pityriasis Rosea</div>
+            <div class="disease-card">Tinea Versicolor</div>
+            <div class="disease-card">Intertrigo</div>
+            <div class="disease-card">Folliculitis</div>
+        </section>
+
+        <!-- Cards Section -->
+        <section class="cards-section">
+            <div class="card">
+                <h3>AI Prediction</h3>
+                <p>Predicts the most probable skin disease based on the uploaded image.</p>
+            </div>
+            <div class="card">
+                <h3>Probability Score</h3>
+                <p>Shows the confidence level of each prediction.</p>
+            </div>
+            <div class="card">
+                <h3>Treatment Suggestions</h3>
+                <p>Personalized recommendations for managing your skin condition.</p>
+            </div>
+            <div class="card">
+                <h3>Doctor Panel</h3>
+                <p>Optional review by doctors/admins for professional advice.</p>
+            </div>
+        </section>
+
+        <!-- About Project Section -->
+        <section class="about-section">
+            <h2>About the Project</h2>
+            <p>The Skin Disease Detector is a healthcare solution powered by computer vision and machine learning, designed to identify common skin conditions such as acne, eczema, and psoriasis.</p>
+            <p>Users can explore common diseases, view probability-based predictions, and get personalized treatment suggestions.</p>
+        </section>
+
+        <!-- Graph/Statistics Section -->
+        <section class="stats-section">
+            <h2>Sample Statistics</h2>
+            <p>Below is a sample graph representing the occurrence rate of different skin diseases:</p>
+            <div class="graph-placeholder">
+                Graph Placeholder
+            </div>
+            <p>Here we illustrate sample trends of common skin conditions to give an overview of their occurrence rates.</p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Skin Disease Detector. All rights reserved.</p>
+    </footer>
+
+    <script src="java.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Info - Skin Disease Detector</title>
+      <!-- Redirect Protection -->
+  <script>
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header + Navbar -->
+  <!-- Header (Same on Every Page) -->
+<header>
+    <h1>Skin Disease Detector</h1>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="upload.html">Upload Image</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="result.html">Results</a>
+        <a href="patient.html" class="active">Patient Info</a>
+        <a href="doctor.html">Doctor Page</a>
+        <a href="about.html">About</a>
+        <a href="FAQS.html">FAQs</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <button id="theme-toggle">🌙 Dark Mode</button>
+</header>
+
+    <!-- Patient Info Section -->
+    <main>
+        <section class="hero-section">
+            <h2>Patient Information</h2>
+            <p>View comprehensive patient information, track disease predictions, and review past suggestions to support informed clinical decisions</p>
+        </section>
+
+        <section class="cards-section">
+            <div class="card">
+                <h3>Patient Name</h3>
+                <p id="patient-name">-</p>
+            </div>
+            <div class="card">
+                <h3>Uploaded Image</h3>
+                <img id="patient-image" src="" alt="Patient Image" style="max-width:100%; border-radius:10px;">
+            </div>
+            <div class="card">
+                <h3>Last Disease Predicted</h3>
+                <p id="last-disease">-</p>
+            </div>
+            <div class="card">
+                <h3>Suggestions Given</h3>
+                <ul id="patient-suggestions">
+                    <li>No data yet</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Optional: Upload New Image -->
+        <section class="upload-section">
+            <div class="upload-card">
+                <input type="file" id="patientFileInput" accept="image/*">
+                <p id="patientFileName">No file chosen</p>
+                <button class="btn-upload" id="patientUploadBtn">Upload & Predict</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Skin Disease Detector. All rights reserved.</p>
+    </footer>
+
+    <!-- JS Files -->
+    <script src="java.js"></script>
+</body>
+</html>

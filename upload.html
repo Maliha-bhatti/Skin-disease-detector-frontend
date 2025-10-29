@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Skin Image</title>
+      <!-- Redirect Protection -->
+  <script>
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header + Navbar -->
+    <!-- Header (Same on Every Page) -->
+<header>
+    <h1>Skin Disease Detector</h1>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="upload.html" class="active">Upload Image</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="result.html">Results</a>
+        <a href="patient.html">Patient Info</a>
+        <a href="doctor.html">Doctor Page</a>
+        <a href="about.html">About</a>
+        <a href="FAQS.html">FAQs</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <button id="theme-toggle">🌙 Dark Mode</button>
+</header>
+
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero-section">
+            <h2>Upload Your Skin Image</h2>
+            <p>Choose an image of the affected area to get instant AI-based predictions and suggestions for treatment.</p>
+        </section>
+
+        <!-- Upload Card -->
+        <section class="upload-section">
+            <div class="upload-card">
+                <label for="fileInput" class="btn-upload">Choose Image</label>
+                <input type="file" id="fileInput" accept="image/*" hidden>
+                <span id="fileName">No file chosen</span>
+            </div>
+        </section>
+
+        <!-- AI Prediction Cards -->
+        <section class="cards-section">
+            <div class="card">
+                <h3>AI Prediction</h3>
+                <p>Predicts the most probable skin disease based on your uploaded image.</p>
+            </div>
+            <div class="card">
+                <h3>Probability Score</h3>
+                <p>Shows the confidence level for each prediction.</p>
+            </div>
+            <div class="card">
+                <h3>Treatment Suggestions</h3>
+                <p>Provides personalized recommendations for care.</p>
+            </div>
+            <div class="card">
+                <h3>Doctor Panel</h3>
+                <p>Optional review by doctors/admin for professional advice.</p>
+            </div>
+        </section>
+
+        <!-- Graph Placeholder -->
+        <section class="stats-section">
+            <h2>Prediction Overview</h2>
+            <p>Upcoming AI results will be displayed here to help track patterns and probabilities.</p>
+            <div class="graph-placeholder">Graph Placeholder</div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Skin Disease Detector. All rights reserved.</p>
+    </footer>
+
+    <script src="java.js"></script>
+</body>
+</html>
